@@ -1,14 +1,14 @@
-"""Builds README.md from devices.json.
+# Writes README.md using the data in devices.json.
+# Run it after changing devices.json. README.md is overwritten every time,
+# so changes made there by hand are lost.
 
-Run it after every change to devices.json. Edit the data or this template,
-never README.md, because the next run overwrites it.
-"""
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+FOLDER = Path(__file__).parent
 
-HEAD = """# No-subscription hardware
+# Text above the tables. The words in braces are filled in by make_readme.
+INTRO = """# No-subscription hardware
 
 What {count} devices with a subscription still do if you don't pay, and free
 software that replaces the paid part.
@@ -18,7 +18,8 @@ and from each project, checked on {checked}. None of them are official and they
 can void the warranty. The date next to each project is its first commit.
 """
 
-TAIL = """
+# Text below the tables.
+ENDING = """
 ## Without a replacement
 
 I found nothing ready to use for these.
@@ -44,31 +45,45 @@ python3 -m unittest
 """
 
 
-def render(data):
-    """Takes the content of devices.json and returns the README text."""
-    parts = [HEAD.format(count=len(data["devices"]), checked=data["checked"])]
-    category = None
-    for d in data["devices"]:
-        if d["category"] != category:
-            category = d["category"]
-            parts.append(
-                f"\n## {category}\n\n"
-                "| Device | Without paying | Replacement | Notes |\n"
-                "|---|---|---|---|\n"
-            )
-        parts.append(
-            f"| **{d['device']}** "
-            f"| {d['without_paying']} [Source]({d['vendor']['url']}) "
-            f"| [{d['replacement']}](https://github.com/{d['repo']}), since {d['since']} "
-            f"| {d['notes']} |\n"
-        )
-    missing = "\n".join(
-        f"| **{d['device']}** | {d['without_paying']} [Source]({d['vendor']['url']}) |"
-        for d in data["no_ready_replacement"]
-    )
-    return "".join(parts) + TAIL.format(missing=missing)
+# Receives one device and returns its row in the table.
+def make_row(device):
+    name = f"**{device['device']}**"
+    without_paying = f"{device['without_paying']} [Source]({device['vendor']['url']})"
+    project = f"[{device['replacement']}](https://github.com/{device['repo']})"
+    replacement = f"{project}, since {device['since']}"
+    return f"| {name} | {without_paying} | {replacement} | {device['notes']} |\n"
+
+
+# Receives a device without a replacement. Its table only has two columns.
+def make_short_row(device):
+    name = f"**{device['device']}**"
+    without_paying = f"{device['without_paying']} [Source]({device['vendor']['url']})"
+    return f"| {name} | {without_paying} |"
+
+
+# Receives everything in devices.json and returns the full text of the README.
+def make_readme(data):
+    text = INTRO.format(count=len(data["devices"]), checked=data["checked"])
+
+    # Devices are already sorted by category in the file,
+    # so a new table starts each time the category changes.
+    current_category = ""
+    for device in data["devices"]:
+        if device["category"] != current_category:
+            current_category = device["category"]
+            text += f"\n## {current_category}\n\n"
+            text += "| Device | Without paying | Replacement | Notes |\n"
+            text += "|---|---|---|---|\n"
+        text += make_row(device)
+
+    short_rows = []
+    for device in data["no_ready_replacement"]:
+        short_rows.append(make_short_row(device))
+
+    text += ENDING.format(missing="\n".join(short_rows))
+    return text
 
 
 if __name__ == "__main__":
-    data = json.loads((ROOT / "devices.json").read_text())
-    (ROOT / "README.md").write_text(render(data))
+    data = json.loads((FOLDER / "devices.json").read_text())
+    (FOLDER / "README.md").write_text(make_readme(data))
