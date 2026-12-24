@@ -4,18 +4,18 @@
     {
       "category": "Health trackers",
       "device": "WHOOP 4.0",
-      "without_paying": "No new data is collected or synced.",
+      "without_paying": "No new data is collected or synced, according to WHOOP's forum.",
       "vendor": {
-        "url": "https://www.community.whoop.com/t/whoop-membership-expired-even-after-i-bought-5-0/12493.md",
+        "url": "https://www.community.whoop.com/t/whoop-membership-expired-even-after-i-bought-5-0/12493",
         "quote": "When a membership expires, new data will not be collected or synced until the membership is active again."
       },
       "replacement": "OpenStrap",
       "repo": "OpenStrap/edge",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/OpenStrap/edge/HEAD/README.md",
         "quote": "Supported: WHOOP 4.0, 5.0, MG, subject to the firmware restrictions below"
       },
-      "notes": "Android and iOS. Users report that firmware 50.43 on WHOOP 5.0 and MG blocks it.",
+      "notes": "Android and iOS. On WHOOP 5.0 and MG, users report missing data with firmware 50.43. The project says to keep the band off the official app.",
       "since": "Jun 2026"
     },
     {
@@ -28,11 +28,11 @@
       },
       "replacement": "Open Ring",
       "repo": "busssard/OpenRing",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/busssard/OpenRing/HEAD/README.md",
         "quote": "Tested on a real device | Oura Ring 4"
       },
-      "notes": "Android only. You need the ring's pairing key. Its author has not tested it on Ring 3 and 5.",
+      "notes": "Android only. You need the ring's pairing key, which you get from an iPhone backup, a rooted Android or by resetting the ring. Its author has not tested it on Ring 3 and 5.",
       "since": "Oct 2026"
     },
     {
@@ -45,28 +45,28 @@
       },
       "replacement": "Free Sleep",
       "repo": "throwaway31265/free-sleep",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/throwaway31265/free-sleep/HEAD/README.md",
         "quote": "lets you control your Eight Sleep Pod locally"
       },
-      "notes": "Schedules, alarms and temperature without internet. To install it you open the base and connect a cable to the board. A firmware reset undoes it. Pod 1 and 2 are not supported.",
+      "notes": "Schedules, alarms and temperature without internet. To install it you open the base and connect a $50 JTAG cable to the board, or solder three wires. You also need a $13 FTDI adapter. A firmware reset undoes it. Pod 1 and 2 are not supported.",
       "since": "Jan 2025"
     },
     {
       "category": "Fitness machines",
       "device": "Peloton Bike and Bike+",
-      "without_paying": "No classes or connected features on the touchscreen.",
+      "without_paying": "Speed, cadence and resistance on the screen. No classes or workout history.",
       "vendor": {
         "url": "https://www.onepeloton.com/membership",
-        "quote": "Peloton Bike, Tread, and Row+ touchscreens require a Peloton All-Access Membership to access content and connected features."
+        "quote": "The screen will display real-time stats like speed, cadence, and resistance while you work out."
       },
       "replacement": "OpenPelo",
       "repo": "doudar/Openpelo",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/doudar/Openpelo/HEAD/README.md",
         "quote": "It is designed primarily for Android-based fitness equipment such as Peloton, Echelon, and NordicTrack"
       },
-      "notes": "Installs other apps on the screen. Peloton classes stay locked.",
+      "notes": "Installs other apps on the screen. It does not unlock Peloton classes. Streaming apps are untested on Peloton.",
       "since": "Dec 2024"
     },
     {
@@ -79,7 +79,7 @@
       },
       "replacement": "STRIDE",
       "repo": "keranm/strideApp",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/keranm/strideApp/HEAD/README.md",
         "quote": "A replacement console app for NordicTrack and ProForm treadmills"
       },
@@ -96,11 +96,11 @@
       },
       "replacement": "QZ (qdomyos-zwift)",
       "repo": "cagnulein/qdomyos-zwift",
-      "proof": {
+      "project_source": {
         "url": "https://github.com/cagnulein/qdomyos-zwift/issues/5387",
         "quote": "The updated QZ versions are expected to support this Echelon firmware"
       },
-      "notes": "Echelon's [July 2025 firmware](https://pipedot.org/6YX2Q) broke it. The developer expects current versions to work, but not every bike is confirmed.",
+      "notes": "Echelon's [July 2025 firmware](https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/) broke QZ. The developer expects current versions to work, but not every bike is confirmed.",
       "since": "Sep 2020"
     },
     {
@@ -113,7 +113,7 @@
       },
       "replacement": "Futurehome add-on for Home Assistant",
       "repo": "adrianjagielak/home-assistant-futurehome",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/adrianjagielak/home-assistant-futurehome/HEAD/README.md",
         "quote": "Designed to be a complete drop-in replacement for the official Futurehome app"
       },
@@ -123,18 +123,18 @@
     {
       "category": "Office",
       "device": "Cisco Meraki MR33, MR42, MR52 and MR18 access points",
-      "without_paying": "With co-termination and per-device licenses, it stops passing traffic to the internet.",
+      "without_paying": "Without a valid license, it stops passing traffic to the internet (co-termination and per-device licenses).",
       "vendor": {
         "url": "https://documentation.meraki.com/Platform_Management/Product_Information/Licensing/Meraki_Licensing_FAQs",
         "quote": "your network products will no longer allow traffic to pass to the Internet"
       },
       "replacement": "OpenWrt",
       "repo": "openwrt/openwrt",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/openwrt/openwrt/HEAD/target/linux/ipq40xx/dts/qcom-ipq4029-mr33.dts",
         "quote": "model = \"Meraki MR33 Access Point\""
       },
-      "notes": "The device has to be opened to flash it. [Guides](https://github.com/halmartin/meraki-openwrt-docs).",
+      "notes": "Usually you have to open it and connect a serial cable. An MR33 with a bootloader from after September 2017 also needs a NAND programmer, which costs more than the device. See the [OpenWrt list](https://openwrt.org/toh/hwdata/meraki/start) and [these guides](https://github.com/halmartin/meraki-openwrt-docs).",
       "since": "Mar 2004"
     },
     {
@@ -147,24 +147,24 @@
       },
       "replacement": "rmfakecloud",
       "repo": "ddvk/rmfakecloud",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/ddvk/rmfakecloud/HEAD/README.md",
         "quote": "This is a replacement of the cloud, in case you want to sync/backup your files"
       },
-      "notes": "You host the server. Check the supported software version before updating the tablet.",
+      "notes": "You host the server. Tested up to reMarkable software 3.27.1, so check before updating the tablet.",
       "since": "Mar 2020"
     },
     {
       "category": "Making things",
       "device": "Brother Skitch PP1 embroidery machine",
-      "without_paying": "It works with the free app, with up to 20 saved designs.",
+      "without_paying": "Works with the free app, which saves up to 20 designs.",
       "vendor": {
         "url": "https://www.brother-usa.com/apps/sewing-embroidery/artspira/artspira-faqs/artspira-plus",
         "quote": "You have unlimited transfers; My Creations storage remains limited to 20 and paid for storage is up to 100."
       },
       "replacement": "ZigZag",
       "repo": "simpsoka/zigzag",
-      "proof": {
+      "project_source": {
         "url": "https://raw.githubusercontent.com/simpsoka/zigzag/HEAD/README.md",
         "quote": "a Brother Skitch (PP1) over Bluetooth"
       },
@@ -175,7 +175,7 @@
   "no_ready_replacement": [
     {
       "device": "Tonal",
-      "without_paying": "Manual weight and a rep counter. For Tonal 1 there are two early projects, [swolectl](https://github.com/d4l3k/swolectl) and [tonal-freedom](https://github.com/sedwardsnowden-hub/tonal-freedom).",
+      "without_paying": "Manual weight and a rep counter, only after the 12-month commitment. For Tonal 1 there are two early projects, [swolectl](https://github.com/d4l3k/swolectl) and [tonal-freedom](https://github.com/sedwardsnowden-hub/tonal-freedom).",
       "vendor": {
         "url": "https://knowledge.tonal.com/kb/guide/en/basic-lift-your-experience-without-a-tonal-membership-2JUYS8Xaya/Steps/4189457",
         "quote": "Basic Lift mode is available on Tonal if you don't have an active Tonal membership."
@@ -183,10 +183,10 @@
     },
     {
       "device": "Tractive GPS pet trackers",
-      "without_paying": "No location. The plan pays for the SIM card inside.",
+      "without_paying": "No live location. The plan pays for the SIM card inside.",
       "vendor": {
-        "url": "https://web.archive.org/web/20261209061616id_/https://help.tractive.com/hc/en-us/articles/17498507643922-Why-do-I-need-a-Subscription-Plan",
-        "quote": "Tractive charges a small subscription fee to cover these costs."
+        "url": "https://tractive.com/blog/en/tech/cat-gps-tracker-without-subscription",
+        "quote": "Many high-quality GPS cat trackers like Tractive require a monthly subscription because they connect to cellular networks using SIM cards."
       }
     },
     {

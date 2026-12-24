@@ -29,7 +29,7 @@ class ListTest(unittest.TestCase):
     def test_every_source_has_a_sentence(self):
         for device in self.data["devices"]:
             self.assertGreater(len(device["vendor"]["quote"]), 20, device["device"])
-            self.assertGreater(len(device["proof"]["quote"]), 20, device["device"])
+            self.assertGreater(len(device["project_source"]["quote"]), 20, device["device"])
         for device in self.data["no_ready_replacement"]:
             self.assertGreater(len(device["vendor"]["quote"]), 20, device["device"])
 

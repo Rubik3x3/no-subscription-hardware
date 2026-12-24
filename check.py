@@ -51,6 +51,7 @@ def check_source(source):
 
     result = subprocess.run(command, capture_output=True)
     output = result.stdout.decode("utf-8", "replace")
+    # The code is after the last line break, the page is everything before it
     page, _, code = output.rpartition("\n")
 
     if only_words(source["quote"]) in only_words(page):
@@ -66,7 +67,7 @@ def check_project(repo):
     command = ["gh", "api", f"repos/{repo}"]
     result = subprocess.run(command, capture_output=True, text=True)
     if result.returncode != 0:
-        return f"could not find the project {repo}"
+        return f"could not check {repo}, {result.stderr.strip()}"
 
     project = json.loads(result.stdout)
     if project["archived"]:
@@ -74,7 +75,8 @@ def check_project(repo):
     if project["full_name"].lower() != repo.lower():
         return f"{repo} is now called {project['full_name']}"
 
-    last_change = datetime.fromisoformat(project["pushed_at"])
+    # Python older than 3.11 does not understand the Z at the end of the date
+    last_change = datetime.fromisoformat(project["pushed_at"].replace("Z", "+00:00"))
     one_year_ago = datetime.now(timezone.utc) - timedelta(days=365)
     if last_change < one_year_ago:
         return f"{repo} has had no changes for a year"
@@ -87,7 +89,7 @@ def check_device(device):
 
     # Devices without a replacement don't have a project to check
     if "repo" in device:
-        results.append(check_source(device["proof"]))
+        results.append(check_source(device["project_source"]))
         results.append(check_project(device["repo"]))
 
     problems = []
