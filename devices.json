@@ -88,23 +88,6 @@
     },
     {
       "category": "Fitness machines",
-      "device": "Hydrow Origin rower",
-      "without_paying": "Live metrics. No workout videos, music or saved progress.",
-      "vendor": {
-        "url": "https://web.archive.org/web/20260809040125id_/https://hydrow.com/blog/can-you-use-hydrow-without-a-subscription-or-membership/",
-        "quote": "In this mode, you will not have access to any pre-recorded, preloaded, or free workout videos."
-      },
-      "replacement": "Catch",
-      "repo": "obelisk79/catch",
-      "proof": {
-        "url": "https://raw.githubusercontent.com/obelisk79/catch/HEAD/README.md",
-        "quote": "Catch replaces the stock launcher on a rooted Hydrow tablet."
-      },
-      "notes": "The tablet has to be rooted.",
-      "since": "Oct 2026"
-    },
-    {
-      "category": "Fitness machines",
       "device": "Echelon Connect bikes",
       "without_paying": "Basic metrics in Freestyle mode, without saving them.",
       "vendor": {
@@ -136,23 +119,6 @@
       },
       "notes": "Needs Home Assistant and the hub's local API enabled.",
       "since": "Jul 2025"
-    },
-    {
-      "category": "Home",
-      "device": "Arlo Ultra, Pro 2, Essential Spotlight and Arlo doorbells",
-      "without_paying": "Live view and basic motion alerts.",
-      "vendor": {
-        "url": "https://us.arlo.com/pages/arlo-secure",
-        "quote": "You can access a live feed of your security cameras and receive basic notifications in the Arlo Secure app when motion is detected without a security camera subscription."
-      },
-      "replacement": "Arlo Cam API",
-      "repo": "brianschrameck/arlo-cam-api",
-      "proof": {
-        "url": "https://raw.githubusercontent.com/brianschrameck/arlo-cam-api/HEAD/README.md",
-        "quote": "this does allow you to use your Arlo camera and Video Doorbell as normal RTSP camera sources"
-      },
-      "notes": "Takes the place of the base station so you can record with your own software. The Arlo app stops working with those cameras. The repo has no license.",
-      "since": "Dec 2020"
     },
     {
       "category": "Office",
@@ -187,40 +153,6 @@
       },
       "notes": "You host the server. Check the supported software version before updating the tablet.",
       "since": "Mar 2020"
-    },
-    {
-      "category": "Office",
-      "device": "Plaud Note, Note Pro and NotePin",
-      "without_paying": "300 minutes of transcription per month.",
-      "vendor": {
-        "url": "https://www.plaud.ai/blogs/news/introducing-the-starter-plan-free-300-minutes-of-gpt-4o-transcription-summarization-each-month",
-        "quote": "300 minutes of transcription per month"
-      },
-      "replacement": "Riffado (formerly OpenPlaud)",
-      "repo": "riffado/riffado",
-      "proof": {
-        "url": "https://raw.githubusercontent.com/riffado/riffado/HEAD/README.md",
-        "quote": "Currently supports the Plaud Note family — Note, Note Pro, and NotePin."
-      },
-      "notes": "Transcribes in the browser or with your own API key. Recordings still go through Plaud's cloud.",
-      "since": "Nov 2025"
-    },
-    {
-      "category": "Making things",
-      "device": "Glowforge Basic, Plus and Pro",
-      "without_paying": "The laser works, without the design tools and the catalog.",
-      "vendor": {
-        "url": "https://support.glowforge.com/hc/en-us/articles/4605387818267-glowforge-premium-account-faq",
-        "quote": "When your trial expires, you'll lose access to the Premium dashboard, creative tools, and catalog designs."
-      },
-      "replacement": "ForgeFIRM",
-      "repo": "openglow-org/forgefirm",
-      "proof": {
-        "url": "https://raw.githubusercontent.com/openglow-org/forgefirm/HEAD/README.md",
-        "quote": "ForgeFIRM replaces the cloud-dependent factory software on the stock control board"
-      },
-      "notes": "Beta. Installed through a serial console, and you can go back to the original firmware. Read the [safety page](https://docs.forgefirm.org/safety/).",
-      "since": "Apr 2020"
     },
     {
       "category": "Making things",
