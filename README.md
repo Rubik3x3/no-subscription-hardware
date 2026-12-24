@@ -8,6 +8,9 @@ and from each project, checked on 2026-12-24. The projects are not official, and
 installing them can void your warranty. The date next to each project is its first
 commit.
 
+Use this information at your own risk. I'm not responsible for damaged devices or
+lost warranties.
+
 ## Health trackers
 
 | Device | Without paying | Replacement | Notes |

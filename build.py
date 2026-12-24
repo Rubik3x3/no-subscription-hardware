@@ -17,6 +17,9 @@ I haven't tested these on real hardware. The information comes from the makers
 and from each project, checked on {checked}. The projects are not official, and
 installing them can void your warranty. The date next to each project is its first
 commit.
+
+Use this information at your own risk. I'm not responsible for damaged devices or
+lost warranties.
 """
 
 # Everything after the devices that have a replacement.
