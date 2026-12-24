@@ -15,7 +15,7 @@ software that replaces the paid part.
 
 I haven't tested these on real hardware. The information comes from the makers
 and from each project, checked on {checked}. None of them are official and they
-can void the warranty.
+can void the warranty. The date next to each project is its first commit.
 """
 
 TAIL = """
@@ -59,7 +59,7 @@ def render(data):
         parts.append(
             f"| **{d['device']}** "
             f"| {d['without_paying']} [Source]({d['vendor']['url']}) "
-            f"| [{d['replacement']}](https://github.com/{d['repo']}) "
+            f"| [{d['replacement']}](https://github.com/{d['repo']}), since {d['since']} "
             f"| {d['notes']} |\n"
         )
     missing = "\n".join(

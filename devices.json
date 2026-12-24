@@ -15,7 +15,8 @@
         "url": "https://raw.githubusercontent.com/OpenStrap/edge/HEAD/README.md",
         "quote": "Supported: WHOOP 4.0, 5.0, MG, subject to the firmware restrictions below"
       },
-      "notes": "Android and iOS. Users report that firmware 50.43 on WHOOP 5.0 and MG blocks it."
+      "notes": "Android and iOS. Users report that firmware 50.43 on WHOOP 5.0 and MG blocks it.",
+      "since": "Jun 2026"
     },
     {
       "category": "Health trackers",
@@ -31,7 +32,8 @@
         "url": "https://raw.githubusercontent.com/busssard/OpenRing/HEAD/README.md",
         "quote": "Tested on a real device | Oura Ring 4"
       },
-      "notes": "Android only. You need the ring's pairing key. Its author has not tested it on Ring 3 and 5."
+      "notes": "Android only. You need the ring's pairing key. Its author has not tested it on Ring 3 and 5.",
+      "since": "Oct 2026"
     },
     {
       "category": "Sleep",
@@ -47,7 +49,8 @@
         "url": "https://raw.githubusercontent.com/throwaway31265/free-sleep/HEAD/README.md",
         "quote": "lets you control your Eight Sleep Pod locally"
       },
-      "notes": "Schedules, alarms and temperature without internet. To install it you open the base and connect a cable to the board. A firmware reset undoes it. Pod 1 and 2 are not supported."
+      "notes": "Schedules, alarms and temperature without internet. To install it you open the base and connect a cable to the board. A firmware reset undoes it. Pod 1 and 2 are not supported.",
+      "since": "Jan 2025"
     },
     {
       "category": "Fitness machines",
@@ -63,7 +66,8 @@
         "url": "https://raw.githubusercontent.com/doudar/Openpelo/HEAD/README.md",
         "quote": "It is designed primarily for Android-based fitness equipment such as Peloton, Echelon, and NordicTrack"
       },
-      "notes": "Installs other apps on the screen. Peloton classes stay locked."
+      "notes": "Installs other apps on the screen. Peloton classes stay locked.",
+      "since": "Dec 2024"
     },
     {
       "category": "Fitness machines",
@@ -79,7 +83,8 @@
         "url": "https://raw.githubusercontent.com/keranm/strideApp/HEAD/README.md",
         "quote": "A replacement console app for NordicTrack and ProForm treadmills"
       },
-      "notes": "For FitPro 1 and FitPro 2 boards. It drives the motor, so read its [safety notes](https://github.com/keranm/strideApp/blob/HEAD/SAFETY.md). A factory reset brings iFIT back."
+      "notes": "For FitPro 1 and FitPro 2 boards. It drives the motor, so read its [safety notes](https://github.com/keranm/strideApp/blob/HEAD/SAFETY.md). A factory reset brings iFIT back.",
+      "since": "Jul 2026"
     },
     {
       "category": "Fitness machines",
@@ -95,7 +100,8 @@
         "url": "https://raw.githubusercontent.com/obelisk79/catch/HEAD/README.md",
         "quote": "Catch replaces the stock launcher on a rooted Hydrow tablet."
       },
-      "notes": "The tablet has to be rooted."
+      "notes": "The tablet has to be rooted.",
+      "since": "Oct 2026"
     },
     {
       "category": "Fitness machines",
@@ -111,7 +117,8 @@
         "url": "https://github.com/cagnulein/qdomyos-zwift/issues/5387",
         "quote": "The updated QZ versions are expected to support this Echelon firmware"
       },
-      "notes": "Echelon's [July 2025 firmware](https://pipedot.org/6YX2Q) broke it. The developer expects current versions to work, but not every bike is confirmed."
+      "notes": "Echelon's [July 2025 firmware](https://pipedot.org/6YX2Q) broke it. The developer expects current versions to work, but not every bike is confirmed.",
+      "since": "Sep 2020"
     },
     {
       "category": "Home",
@@ -127,7 +134,8 @@
         "url": "https://raw.githubusercontent.com/adrianjagielak/home-assistant-futurehome/HEAD/README.md",
         "quote": "Designed to be a complete drop-in replacement for the official Futurehome app"
       },
-      "notes": "Needs Home Assistant and the hub's local API enabled."
+      "notes": "Needs Home Assistant and the hub's local API enabled.",
+      "since": "Jul 2025"
     },
     {
       "category": "Home",
@@ -143,7 +151,8 @@
         "url": "https://raw.githubusercontent.com/brianschrameck/arlo-cam-api/HEAD/README.md",
         "quote": "this does allow you to use your Arlo camera and Video Doorbell as normal RTSP camera sources"
       },
-      "notes": "Takes the place of the base station so you can record with your own software. The Arlo app stops working with those cameras. The repo has no license."
+      "notes": "Takes the place of the base station so you can record with your own software. The Arlo app stops working with those cameras. The repo has no license.",
+      "since": "Dec 2020"
     },
     {
       "category": "Office",
@@ -159,7 +168,8 @@
         "url": "https://raw.githubusercontent.com/openwrt/openwrt/HEAD/target/linux/ipq40xx/dts/qcom-ipq4029-mr33.dts",
         "quote": "model = \"Meraki MR33 Access Point\""
       },
-      "notes": "The device has to be opened to flash it. [Guides](https://github.com/halmartin/meraki-openwrt-docs)."
+      "notes": "The device has to be opened to flash it. [Guides](https://github.com/halmartin/meraki-openwrt-docs).",
+      "since": "Mar 2004"
     },
     {
       "category": "Office",
@@ -175,7 +185,8 @@
         "url": "https://raw.githubusercontent.com/ddvk/rmfakecloud/HEAD/README.md",
         "quote": "This is a replacement of the cloud, in case you want to sync/backup your files"
       },
-      "notes": "You host the server. Check the supported software version before updating the tablet."
+      "notes": "You host the server. Check the supported software version before updating the tablet.",
+      "since": "Mar 2020"
     },
     {
       "category": "Office",
@@ -191,7 +202,8 @@
         "url": "https://raw.githubusercontent.com/riffado/riffado/HEAD/README.md",
         "quote": "Currently supports the Plaud Note family — Note, Note Pro, and NotePin."
       },
-      "notes": "Transcribes in the browser or with your own API key. Recordings still go through Plaud's cloud."
+      "notes": "Transcribes in the browser or with your own API key. Recordings still go through Plaud's cloud.",
+      "since": "Nov 2025"
     },
     {
       "category": "Making things",
@@ -207,7 +219,8 @@
         "url": "https://raw.githubusercontent.com/openglow-org/forgefirm/HEAD/README.md",
         "quote": "ForgeFIRM replaces the cloud-dependent factory software on the stock control board"
       },
-      "notes": "Beta. Installed through a serial console, and you can go back to the original firmware. Read the [safety page](https://docs.forgefirm.org/safety/)."
+      "notes": "Beta. Installed through a serial console, and you can go back to the original firmware. Read the [safety page](https://docs.forgefirm.org/safety/).",
+      "since": "Apr 2020"
     },
     {
       "category": "Making things",
@@ -223,7 +236,8 @@
         "url": "https://raw.githubusercontent.com/simpsoka/zigzag/HEAD/README.md",
         "quote": "a Brother Skitch (PP1) over Bluetooth"
       },
-      "notes": "Converts SVG files to stitches and sends them over Bluetooth."
+      "notes": "Converts SVG files to stitches and sends them over Bluetooth.",
+      "since": "Nov 2026"
     }
   ],
   "no_ready_replacement": [
