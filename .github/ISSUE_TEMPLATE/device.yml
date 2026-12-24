@@ -1,25 +1,23 @@
-name: Add or fix a device
-description: Suggest a device, correct an entry, or report how a replacement worked for you
+name: Device
+description: Add a device, fix one, or say how a replacement worked
 body:
   - type: input
     id: device
     attributes:
-      label: Device and exact model
+      label: Device and model
     validations:
       required: true
   - type: input
     id: vendor
     attributes:
-      label: Link to the maker's page that says what works without paying
+      label: Maker's page about using it without paying
     validations:
       required: true
   - type: input
     id: replacement
     attributes:
-      label: Link to the replacement
-      description: Leave it empty if you don't know one.
+      label: Replacement
   - type: textarea
     id: tested
     attributes:
-      label: Did you try it?
-      description: Firmware version, what works, what doesn't, and the date.
+      label: If you tried it, firmware version and what works

@@ -15,12 +15,12 @@
         "url": "https://raw.githubusercontent.com/OpenStrap/edge/HEAD/README.md",
         "quote": "Supported: WHOOP 4.0, 5.0, MG, subject to the firmware restrictions below"
       },
-      "notes": "Android and iOS. On WHOOP 5.0 and MG, users report that recent firmware (50.43.x) stops third-party apps from reading data. Keep the band away from the official app if you plan to switch."
+      "notes": "Android and iOS. Users report that firmware 50.43 on WHOOP 5.0 and MG blocks it."
     },
     {
       "category": "Health trackers",
       "device": "Oura Ring 4",
-      "without_paying": "Three daily scores, battery level and settings. No detailed data in the app; CSV export still works.",
+      "without_paying": "Three daily scores, battery and settings. You can still export your data as CSV.",
       "vendor": {
         "url": "https://support.ouraring.com/hc/en-us/articles/4409086524819-Oura-Membership",
         "quote": "Without an active membership, you'll only be able to see your three daily Oura scores (Readiness, Activity, and Sleep), ring battery, basic profile information, app settings, and the Explore content."
@@ -31,12 +31,12 @@
         "url": "https://raw.githubusercontent.com/busssard/OpenRing/HEAD/README.md",
         "quote": "Tested on a real device | Oura Ring 4"
       },
-      "notes": "Android only. Needs the ring's pairing key. Ring 3 and Ring 5 should work but the author has not tested them. Ring Gen 2 never needed a membership."
+      "notes": "Android only. You need the ring's pairing key. Its author has not tested it on Ring 3 and 5."
     },
     {
       "category": "Sleep",
       "device": "Eight Sleep Pod 3, 4 and 5",
-      "without_paying": "Manual temperature from the app. Most other features are off.",
+      "without_paying": "Manual temperature from the app.",
       "vendor": {
         "url": "https://www.eightsleep.com/terms-of-service/",
         "quote": "Without an active subscription, you can still manually set and adjust the temperature of each side of the Pod in the App, but most other features will be unavailable."
@@ -47,12 +47,12 @@
         "url": "https://raw.githubusercontent.com/throwaway31265/free-sleep/HEAD/README.md",
         "quote": "lets you control your Eight Sleep Pod locally"
       },
-      "notes": "You open the base and connect a cable to its circuit board to install it. After that, schedules, alarms and temperature work without internet. A firmware reset undoes it. Of the biometrics, only heart rate has been validated. Not for Pod 1 or 2."
+      "notes": "Schedules, alarms and temperature without internet. To install it you open the base and connect a cable to the board. A firmware reset undoes it. Pod 1 and 2 are not supported."
     },
     {
       "category": "Fitness machines",
       "device": "Peloton Bike and Bike+",
-      "without_paying": "The touchscreen needs the membership for classes and connected features.",
+      "without_paying": "No classes or connected features on the touchscreen.",
       "vendor": {
         "url": "https://www.onepeloton.com/membership",
         "quote": "Peloton Bike, Tread, and Row+ touchscreens require a Peloton All-Access Membership to access content and connected features."
@@ -63,12 +63,12 @@
         "url": "https://raw.githubusercontent.com/doudar/Openpelo/HEAD/README.md",
         "quote": "It is designed primarily for Android-based fitness equipment such as Peloton, Echelon, and NordicTrack"
       },
-      "notes": "Installs other apps on the Peloton screen from a computer. It does not unlock Peloton classes. What works depends on the tablet model and firmware."
+      "notes": "Installs other apps on the screen. Peloton classes stay locked."
     },
     {
       "category": "Fitness machines",
       "device": "NordicTrack and ProForm treadmills (iFIT)",
-      "without_paying": "Manual mode and a limited number of workouts.",
+      "without_paying": "Manual mode and a few workouts.",
       "vendor": {
         "url": "https://web.archive.org/web/20261002060333id_/https://www.nordictrack.com/au/ifit-faq",
         "quote": "If you don't renew your subscription, you will have access to a limited number of iFIT workouts."
@@ -79,12 +79,12 @@
         "url": "https://raw.githubusercontent.com/keranm/strideApp/HEAD/README.md",
         "quote": "A replacement console app for NordicTrack and ProForm treadmills"
       },
-      "notes": "It controls a motor: read the project's SAFETY.md first. Works with FitPro 1 and FitPro 2 boards; check your model in its list. A factory reset brings iFIT back."
+      "notes": "For FitPro 1 and FitPro 2 boards. It drives the motor, so read its [safety notes](https://github.com/keranm/strideApp/blob/HEAD/SAFETY.md). A factory reset brings iFIT back."
     },
     {
       "category": "Fitness machines",
       "device": "Hydrow Origin rower",
-      "without_paying": "Live metrics. No workout videos, no music and no saved progress.",
+      "without_paying": "Live metrics. No workout videos, music or saved progress.",
       "vendor": {
         "url": "https://web.archive.org/web/20260809040125id_/https://hydrow.com/blog/can-you-use-hydrow-without-a-subscription-or-membership/",
         "quote": "In this mode, you will not have access to any pre-recorded, preloaded, or free workout videos."
@@ -95,12 +95,12 @@
         "url": "https://raw.githubusercontent.com/obelisk79/catch/HEAD/README.md",
         "quote": "Catch replaces the stock launcher on a rooted Hydrow tablet."
       },
-      "notes": "You have to root the tablet. New project with very few users."
+      "notes": "The tablet has to be rooted."
     },
     {
       "category": "Fitness machines",
       "device": "Echelon Connect bikes",
-      "without_paying": "Freestyle mode with basic metrics. Workout statistics are not stored.",
+      "without_paying": "Basic metrics in Freestyle mode, without saving them.",
       "vendor": {
         "url": "https://support.echelonfit.com/kb/article/95-can-i-use-the-equipment-without-a-membership",
         "quote": "However, your workout statistics and other information will not be stored."
@@ -111,12 +111,12 @@
         "url": "https://github.com/cagnulein/qdomyos-zwift/issues/5387",
         "quote": "The updated QZ versions are expected to support this Echelon firmware"
       },
-      "notes": "A [July 2025 firmware update](https://pipedot.org/6YX2Q) from Echelon broke QZ. The developer says current QZ versions should work with it, but not every bike has been confirmed."
+      "notes": "Echelon's [July 2025 firmware](https://pipedot.org/6YX2Q) broke it. The developer expects current versions to work, but not every bike is confirmed."
     },
     {
       "category": "Home",
       "device": "Futurehome Smarthub",
-      "without_paying": "The app no longer controls devices, automations, modes or energy services.",
+      "without_paying": "The app stops controlling devices, automations, modes and energy services.",
       "vendor": {
         "url": "https://web.archive.org/web/20261219052956id_/https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription",
         "quote": "You lose access to controlling devices, configuring; automations, modes, shortcuts, and energy services."
@@ -127,7 +127,7 @@
         "url": "https://raw.githubusercontent.com/adrianjagielak/home-assistant-futurehome/HEAD/README.md",
         "quote": "Designed to be a complete drop-in replacement for the official Futurehome app"
       },
-      "notes": "Needs Home Assistant and the hub's local API turned on. The project suggests blocking the hub's internet access so an update cannot break it."
+      "notes": "Needs Home Assistant and the hub's local API enabled."
     },
     {
       "category": "Home",
@@ -143,12 +143,12 @@
         "url": "https://raw.githubusercontent.com/brianschrameck/arlo-cam-api/HEAD/README.md",
         "quote": "this does allow you to use your Arlo camera and Video Doorbell as normal RTSP camera sources"
       },
-      "notes": "Acts as the Arlo base station, so you can record with your own software. The Arlo app stops working with those cameras. The repo has no license file."
+      "notes": "Takes the place of the base station so you can record with your own software. The Arlo app stops working with those cameras. The repo has no license."
     },
     {
       "category": "Office",
       "device": "Cisco Meraki MR33, MR42, MR52 and MR18 access points",
-      "without_paying": "Under co-termination and per-device licenses, the hardware stops passing traffic to the internet.",
+      "without_paying": "With co-termination and per-device licenses, it stops passing traffic to the internet.",
       "vendor": {
         "url": "https://documentation.meraki.com/Platform_Management/Product_Information/Licensing/Meraki_Licensing_FAQs",
         "quote": "your network products will no longer allow traffic to pass to the Internet"
@@ -159,7 +159,7 @@
         "url": "https://raw.githubusercontent.com/openwrt/openwrt/HEAD/target/linux/ipq40xx/dts/qcom-ipq4029-mr33.dts",
         "quote": "model = \"Meraki MR33 Access Point\""
       },
-      "notes": "Flashing usually means opening the device and using a serial or chip programmer. See [these guides](https://github.com/halmartin/meraki-openwrt-docs). Many recent models have secure boot, which may block it."
+      "notes": "The device has to be opened to flash it. [Guides](https://github.com/halmartin/meraki-openwrt-docs)."
     },
     {
       "category": "Office",
@@ -175,12 +175,12 @@
         "url": "https://raw.githubusercontent.com/ddvk/rmfakecloud/HEAD/README.md",
         "quote": "This is a replacement of the cloud, in case you want to sync/backup your files"
       },
-      "notes": "You host the server. Check which reMarkable software version it supports before updating the tablet. No handwriting search."
+      "notes": "You host the server. Check the supported software version before updating the tablet."
     },
     {
       "category": "Office",
       "device": "Plaud Note, Note Pro and NotePin",
-      "without_paying": "300 minutes of transcription a month.",
+      "without_paying": "300 minutes of transcription per month.",
       "vendor": {
         "url": "https://www.plaud.ai/blogs/news/introducing-the-starter-plan-free-300-minutes-of-gpt-4o-transcription-summarization-each-month",
         "quote": "300 minutes of transcription per month"
@@ -191,12 +191,12 @@
         "url": "https://raw.githubusercontent.com/riffado/riffado/HEAD/README.md",
         "quote": "Currently supports the Plaud Note family — Note, Note Pro, and NotePin."
       },
-      "notes": "Transcribes in the browser for free or with your own API key. Recordings still go through Plaud's cloud, so you need a Plaud account."
+      "notes": "Transcribes in the browser or with your own API key. Recordings still go through Plaud's cloud."
     },
     {
       "category": "Making things",
       "device": "Glowforge Basic, Plus and Pro",
-      "without_paying": "The laser works. You lose the design tools and the catalog.",
+      "without_paying": "The laser works, without the design tools and the catalog.",
       "vendor": {
         "url": "https://support.glowforge.com/hc/en-us/articles/4605387818267-glowforge-premium-account-faq",
         "quote": "When your trial expires, you'll lose access to the Premium dashboard, creative tools, and catalog designs."
@@ -207,12 +207,12 @@
         "url": "https://raw.githubusercontent.com/openglow-org/forgefirm/HEAD/README.md",
         "quote": "ForgeFIRM replaces the cloud-dependent factory software on the stock control board"
       },
-      "notes": "Beta firmware for a laser: read [its safety page](https://docs.forgefirm.org/safety/) first. You install it through a serial console, and can go back to the factory firmware. Runs the machine without Glowforge's servers. You prepare designs in other software."
+      "notes": "Beta. Installed through a serial console, and you can go back to the original firmware. Read the [safety page](https://docs.forgefirm.org/safety/)."
     },
     {
       "category": "Making things",
       "device": "Brother Skitch PP1 embroidery machine",
-      "without_paying": "The machine works with the free app, which stores up to 20 of your designs. Artspira+ adds storage, designs and editing tools.",
+      "without_paying": "It works with the free app, with up to 20 saved designs.",
       "vendor": {
         "url": "https://www.brother-usa.com/apps/sewing-embroidery/artspira/artspira-faqs/artspira-plus",
         "quote": "You have unlimited transfers; My Creations storage remains limited to 20 and paid for storage is up to 100."
@@ -223,13 +223,13 @@
         "url": "https://raw.githubusercontent.com/simpsoka/zigzag/HEAD/README.md",
         "quote": "a Brother Skitch (PP1) over Bluetooth"
       },
-      "notes": "Turns SVG files into stitches and sends them to the machine without Artspira."
+      "notes": "Converts SVG files to stitches and sends them over Bluetooth."
     }
   ],
   "no_ready_replacement": [
     {
       "device": "Tonal",
-      "without_paying": "Basic Lift mode: manual weight and a rep counter. Two early projects exist for Tonal 1, neither of them a finished app: [swolectl](https://github.com/d4l3k/swolectl) drives the motor from Python and [tonal-freedom](https://github.com/sedwardsnowden-hub/tonal-freedom) opens up its tablet.",
+      "without_paying": "Manual weight and a rep counter. For Tonal 1 there are two early projects, [swolectl](https://github.com/d4l3k/swolectl) and [tonal-freedom](https://github.com/sedwardsnowden-hub/tonal-freedom).",
       "vendor": {
         "url": "https://knowledge.tonal.com/kb/guide/en/basic-lift-your-experience-without-a-tonal-membership-2JUYS8Xaya/Steps/4189457",
         "quote": "Basic Lift mode is available on Tonal if you don't have an active Tonal membership."
@@ -237,7 +237,7 @@
     },
     {
       "device": "Tractive GPS pet trackers",
-      "without_paying": "The plan pays for the built-in SIM card that sends the location.",
+      "without_paying": "No location. The plan pays for the SIM card inside.",
       "vendor": {
         "url": "https://web.archive.org/web/20261209061616id_/https://help.tractive.com/hc/en-us/articles/17498507643922-Why-do-I-need-a-Subscription-Plan",
         "quote": "Tractive charges a small subscription fee to cover these costs."
@@ -245,7 +245,7 @@
     },
     {
       "device": "Ring cameras and doorbells",
-      "without_paying": "Live view and alerts, no video history. The author of [ring-mqtt](https://github.com/tsightler/ring-mqtt) knows of no way to control them locally.",
+      "without_paying": "Live view and alerts, no video history.",
       "vendor": {
         "url": "https://ring.com/blog/home-security/ring-cameras-without-subscription",
         "quote": "The only thing you don’t get without a Ring Protect Plan is cloud video history and related recording features."
